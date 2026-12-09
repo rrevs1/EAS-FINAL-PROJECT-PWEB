@@ -319,16 +319,21 @@ erDiagram
 
 ## 8. Design UI
 
+### Halaman Beranda
 <img width="453" height="389" alt="image" src="https://github.com/user-attachments/assets/c1680b88-5169-4b6b-a412-914afc2d17b2" />
 <br>
 <img width="453" height="125" alt="image" src="https://github.com/user-attachments/assets/88f4b842-35a1-4452-90db-8811679290a2" />
-<br>
+
+### Halaman Fitur
 <img width="453" height="388" alt="image" src="https://github.com/user-attachments/assets/a86004b9-41ed-4f5f-8bfe-ec7a21a0333c" />
-<br>
+
+### Halaman Cara Kerja
 <img width="453" height="235" alt="image" src="https://github.com/user-attachments/assets/627aea93-a5d1-4679-9447-36e580574a35" />
-<br>
+
+### Halaman Kondisi Stok
 <img width="453" height="321" alt="image" src="https://github.com/user-attachments/assets/660eb43a-9a95-4729-bce3-ac9263bb168b" />
-<br>
+
+### Halaman Peran
 <img width="453" height="275" alt="image" src="https://github.com/user-attachments/assets/0af94579-9743-445f-9714-42d385b37827" />
 <br>
 <img width="453" height="212" alt="image" src="https://github.com/user-attachments/assets/b962a43d-0d13-4b29-8563-04cb62cb98af" />
