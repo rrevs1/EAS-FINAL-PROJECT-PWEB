@@ -349,36 +349,42 @@ erDiagram
 ### Halaman Barang
 #### Admin
 <img width="453" alt="Screenshot 2026-12-09 203401" src="https://github.com/user-attachments/assets/64194ef0-a7da-4092-ac42-d5a84fff0040" />
+
 #### Staf
 <img width="453" alt="Screenshot 2026-12-09 203618" src="https://github.com/user-attachments/assets/38da9450-1464-4a62-b709-028c904c14b7" />
 
 ### Halaman Kategori
 #### Admin
 <img width="453" alt="Screenshot 2026-12-09 203408" src="https://github.com/user-attachments/assets/e1dd3053-753b-4364-a611-96726c228691" />
+
 #### Staf
 <img width="453" alt="Screenshot 2026-12-09 203625" src="https://github.com/user-attachments/assets/1b602b47-53c0-4bd6-bb6e-ebcf434113e5" />
 
 ### Halaman Supplier
 #### Admin
 <img width="453" alt="Screenshot 2026-12-09 203417" src="https://github.com/user-attachments/assets/15ca2077-4ad6-4bc9-9b69-9eb93d910e07" />
+
 #### Staf
 <img width="453" alt="Screenshot 2026-12-09 203632" src="https://github.com/user-attachments/assets/223dc347-5b14-47ca-896e-fdaa148fcbe1" />
 
 ### Halaman Catat Stok
 #### Admin
 <img width="453" alt="Screenshot 2026-12-09 203427" src="https://github.com/user-attachments/assets/e1900b07-35a7-4991-aca2-8b9167a524e2" />
+
 #### Staf
 <img width="453" alt="Screenshot 2026-12-09 203640" src="https://github.com/user-attachments/assets/a2960347-7fe9-4e57-b27b-30444510a0b6" />
 
 ### Halaman Riwayat Stok
 #### Admin
 <img width="453" alt="Screenshot 2026-12-09 203439" src="https://github.com/user-attachments/assets/e6be494c-04a2-4089-8722-52c0743b54a1" />
+
 #### Staf
 <img width="453" alt="Screenshot 2026-12-09 203650" src="https://github.com/user-attachments/assets/4314909e-479f-4762-9191-a3e807449e6e" />
 
 ### Halaman Rekomendasi Restock
 #### Admin
 <img width="453" alt="Screenshot 2026-12-09 203453" src="https://github.com/user-attachments/assets/a3cb777f-9578-4752-99eb-18e7cf4220f7" />
+
 #### Staf
 <img width="453" alt="Screenshot 2026-12-09 203658" src="https://github.com/user-attachments/assets/cf08bfe8-3d69-4253-a4ff-2039ae3a9ced" />
 
