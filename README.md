@@ -135,23 +135,23 @@ Buka menu **Pengguna** untuk menambah akun (username 3 sampai 50 huruf/angka, pa
 
 ```
 atk/
-├── config.php        Koneksi database dan fungsi bantu
-├── home.php          Landing page
-├── login.php         Login
-├── logout.php        Logout
-├── index.php         Dashboard
-├── data.php          Barang, kategori, supplier, dan live search
-├── stok.php          Catat stok masuk dan keluar
-├── riwayat.php       Riwayat transaksi
-├── restock.php       Rekomendasi restock
-├── io.php            Import dan export CSV
-├── users.php         Kelola pengguna
-├── database.sql      Skrip database dan data contoh
-├── .htaccess         Menjadikan home.php halaman pertama
-├── assets/           style.css, app.js, landing.css, landing.js
+├── config.php        # Koneksi database dan fungsi bantu
+├── home.php          # Landing page
+├── login.php         # Login
+├── logout.php        # Logout
+├── index.php         # Dashboard
+├── data.php          # Barang, kategori, supplier, dan live search
+├── stok.php          # Catat stok masuk dan keluar
+├── riwayat.php       # Riwayat transaksi
+├── restock.php       # Rekomendasi restock
+├── io.php            # Import dan export CSV
+├── users.php         # Kelola pengguna
+├── database.sql      # Skrip database dan data contoh
+├── .htaccess         # Menjadikan home.php halaman pertama
+├── assets/           
 │   ├── style.css
 │   ├── landing.css
 │   ├── app.js   
 │   └── landing.js
-└── uploads/          Foto barang (dibuat otomatis)
+└── uploads/          # Foto barang (dibuat otomatis)
 ```
