@@ -2,7 +2,7 @@
 
 Sistem Informasi Manajemen Inventaris Alat Tulis Kantor berbasis web. Dibuat untuk Ujian Praktik Pemrograman Web (soal No. 1, Inventory Management).
 
-Aplikasi ini mengelola data barang, kategori, dan supplier, mencatat stok masuk dan keluar, menampilkan dashboard dengan grafik, serta memberi rekomendasi barang yang perlu dibeli lagi. Penjelasan lengkap tentang rancangan, informasi, fitur, dan desain database ada di [`perencanaan.md`](perencanaan.md).
+Aplikasi ini mengelola data barang, kategori, dan supplier, mencatat stok masuk dan keluar, menampilkan dashboard dengan grafik, serta memberi rekomendasi barang yang perlu dibeli lagi. Penjelasan lengkap tentang rancangan, informasi, fitur, dan desain database ada di [`perencanaan.md`](PERENCANAAN.md).
 
 ## Tim
 
@@ -10,6 +10,17 @@ Aplikasi ini mengelola data barang, kategori, dan supplier, mencatat stok masuk 
 |---|---|
 | Sanchia Revana Koasasi | 5025251060 |
 | Mas Ayu Lana Afiah | 5025251064 |
+
+## Landing Page
+
+<img width="948" height="539" alt="Screenshot 2026-12-15 224954" src="https://github.com/user-attachments/assets/30ca092c-19f3-4d41-b635-2d9a5eb73bf1" />
+<img width="959" height="539" alt="Screenshot 2026-12-15 225002" src="https://github.com/user-attachments/assets/d8e6c12d-9ab8-4c92-bf64-345863cfcceb" />
+<img width="959" height="539" alt="Screenshot 2026-12-15 225018" src="https://github.com/user-attachments/assets/7bb6fd90-c6bc-4a4b-8d30-e514eee8c927" />
+<img width="959" height="539" alt="Screenshot 2026-12-15 225047" src="https://github.com/user-attachments/assets/644c4a34-cc56-432f-b895-906e9a4d4419" />
+<img width="947" height="539" alt="Screenshot 2026-12-15 224901" src="https://github.com/user-attachments/assets/43ecd5bc-cc5e-4cde-ba56-7c791caaa493" />
+<img width="947" height="539" alt="Screenshot 2026-12-15 224922" src="https://github.com/user-attachments/assets/0c3bf473-e8fc-4a98-8382-0b0324abeed1" />
+<img width="946" height="539" alt="Screenshot 2026-12-15 224930" src="https://github.com/user-attachments/assets/de874108-daf4-4641-ad38-2364222e9607" />
+<img width="944" height="539" alt="Screenshot 2026-12-15 224944" src="https://github.com/user-attachments/assets/97d12833-f25a-4894-b8c2-a472beef3908" />
 
 ## Teknologi
 
