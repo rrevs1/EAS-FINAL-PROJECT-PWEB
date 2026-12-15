@@ -28,16 +28,19 @@ Teknologi: HTML, CSS, Bootstrap 5, JavaScript (Chart.js), PHP Native (PDO), MySQ
 **Data**
 - Export CSV barang dan riwayat; import CSV barang (kode yang sudah ada diperbarui, stok ikut diganti dan tidak masuk log).
 
+**Landing page**
+- Halaman awal publik (`home.php`) sebelum login: hero, statistik, fitur, cara kerja, kondisi stok dari database, peran, dan tombol Masuk. Responsif dan beranimasi.
+
 **Keamanan**: prepared statements, token CSRF, escape output, regenerasi sesi, validasi upload.
 
 ## Instalasi (XAMPP, PHP 8+, aktifkan ekstensi fileinfo)
 1. Salin folder `atk` ke `htdocs`.
 2. Jalankan Apache dan MySQL.
 3. Import `database.sql` lewat phpMyAdmin (akan menghapus dan membuat ulang database `db_atk`).
-4. Buka http://localhost/atk/login.php
+4. Buka http://localhost/atk/ (landing page), lalu klik Masuk atau buka http://localhost/atk/login.php
 5. Akun awal (dibuat otomatis): `admin` / `admin123` dan `staf` / `staf123`. Ganti setelah login.
 
 Bootstrap, Chart.js, dan font dimuat dari CDN, jadi perlu internet. Koneksi database ada di `config.php`.
 
 ## Struktur
-config.php, login.php, logout.php, index.php (dashboard), data.php (CRUD + live search), stok.php, riwayat.php, restock.php, users.php, io.php (import/export), assets/, uploads/, database.sql
+config.php, home.php (landing page), login.php, logout.php, index.php (dashboard), data.php (CRUD + live search), stok.php, riwayat.php, restock.php, users.php, io.php (import/export), assets/, uploads/, database.sql
